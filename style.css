@@ -1,0 +1,116 @@
+/* General reset and dark background */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000000;
+    color: #ffffff;
+    /* Using a serif font to exactly match your screenshot */
+    font-family: "Times New Roman", Times, serif; 
+    padding: 40px 60px;
+}
+
+h1 {
+    font-size: 28px;
+    font-weight: normal;
+    margin-bottom: 40px;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+/* Wide Form Spacing */
+.form-container {
+    display: flex;
+    justify-content: space-between; /* Pushes inputs far apart */
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    width: 28%; /* Keeps them contained but widely spaced */
+}
+
+.input-group label {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.input-group input {
+    background-color: transparent;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    padding: 10px;
+    /* Sans-serif for inputs usually looks cleaner, even if labels are serif */
+    font-family: Arial, sans-serif; 
+    outline: none;
+}
+
+/* Input Placeholders */
+.input-group input::placeholder {
+    color: #777;
+}
+
+/* Add User Button */
+#add-btn {
+    background-color: #ffffff;
+    color: #000000;
+    border: none;
+    padding: 10px 25px;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Messages */
+#message-container p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.error-text {
+    color: #ff0000; /* Bright red */
+}
+
+.success-text {
+    color: #00ff00; /* Bright green */
+}
+
+/* Split-Pill Employee Row Layout */
+.employee-row {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Space between the data pill and delete button */
+    margin-bottom: 15px;
+}
+
+.data-pill {
+    display: flex;
+    justify-content: space-around; /* Spreads name, profession, and age */
+    align-items: center;
+    border: 1px solid #ffffff;
+    border-radius: 40px; /* Rounded pill shape */
+    padding: 15px 30px;
+    width: 450px; /* Fixed width to match the visual proportion */
+    font-family: Arial, sans-serif;
+}
+
+.delete-btn {
+    background-color: #ffffff;
+    color: #000000;
+    border: none;
+    border-radius: 30px; /* Rounded pill shape */
+    padding: 12px 25px;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
